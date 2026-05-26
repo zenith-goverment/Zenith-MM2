@@ -1,11 +1,11 @@
 local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
 local Window = Rayfield:CreateWindow({
-   Name = "Murder Mystery 2 OP",
-   LoadingTitle = "Made by freScript on scriptblox",
-   LoadingSubtitle = "by frescript",
+   Name = "Zenith Hub | MM2",
+   LoadingTitle = "Zenith Hub",
+   LoadingSubtitle = "by @cakisbetter",
    ConfigurationSaving = {
       Enabled = true,
-      FolderName = MurderMysteryFre, -- Create a custom folder for your hub/game
+      FolderName = Zenith, -- Create a custom folder for your hub/game
       FileName = "FreScriptsScriptblox"
    }
 })
@@ -367,8 +367,8 @@ local Button = Tab:CreateButton({
         game.Players.LocalPlayer.Character.Humanoid.Health = 0
 
         ReyField:Notify({
-            Title = "Weapon Update",
-            Content = "Got every weapon/gun (Client)",
+            Title = "Zenith Hub",
+            Content = "MM2",
             Duration = 3
         })
     end,
